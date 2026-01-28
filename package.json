@@ -1,22 +1,19 @@
 {
   "name": "lovelace-mushroom-climate",
-  "version": "5.0.9",
+  "version": "1.0.0",
   "description": "Mushroom Climate Card for Home Assistant",
   "main": "index.js",
   "scripts": {
     "start": "rollup -c --watch --bundleConfigAsCjs",
     "build": "rollup -c --bundleConfigAsCjs",
-    "format": "prettier --write .",
-    "start:hass-stable": "docker run --rm -p8123:8123 -v ./.hass_dev:/config homeassistant/home-assistant:stable",
-    "start:hass": "docker run --rm -p8123:8123 -v ./.hass_dev:/config homeassistant/home-assistant:beta",
-    "start:hass-dev": "docker run --rm -p8123:8123 -v ./.hass_dev:/config homeassistant/home-assistant:dev"
+    "format": "prettier --write ."
   },
   "author": "Paul Bottein",
   "repository": {
     "type": "git",
-    "url": "https://github.com/piitaya/lovelace-mushroom"
+    "url": "https://github.com/kleist/lovelace-mushroom-climate"
   },
-  "license": "ISC",
+  "license": "Apache-2.0",
   "dependencies": {
     "@material/mwc-select": "^0.27.0",
     "@material/mwc-textfield": "^0.27.0",
